@@ -1,10 +1,10 @@
 ### URI Scheme Examples
 
-> TBC: deciding on the most 
+> TBC: what URI scheme format are we shipping?
 
-#### Transaction
+### Transaction
 
-### Current
+#### Current
 
 ```c
 algorand://
@@ -13,7 +13,7 @@ algorand://
 ```
 
 
-##### Path + Query
+#### Path + Query
 
 ```c
 algorand://
@@ -22,14 +22,15 @@ algorand://
 			?action=send
 			&amount=150000
 ```
+
 This example uses a hierarchical path to specify the account initiating the transaction, and employs query parameters to detail the action (send) and the amount of the transaction. 
 
-Pro's: 
+###### Pro's
 
 - Readability 
 - Maps directly to the action being performed
 
-Con's
+###### Con's
 
 - TBC
 
@@ -52,6 +53,9 @@ Pro's:
 
 - More flexible and generic
 
+Con's:
+
+- TBD
 
 #### Transaction Reference 
 
@@ -72,7 +76,9 @@ Pro's:
 - Compact (is this a pro?!)
 - Aligns with the terminology used in Algorand's transaction fields
 
+Con's:
 
+- TBD
 
 
 #### Opt-In
